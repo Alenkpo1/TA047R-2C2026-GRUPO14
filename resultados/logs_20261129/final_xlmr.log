@@ -1,0 +1,45 @@
+inicio s�b 28/11/2026 19:40:28,56 
+Checkpoint: {'model_id': 'FacebookAI/xlm-roberta-base', 'revision': 'e73636d4f797dec63c3081bb6ed5c7b0bb3f2089', 'url': 'https://huggingface.co/FacebookAI/xlm-roberta-base/tree/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089', 'supervision': 'solo preentrenamiento sin etiquetas (sin ajuste de sentimiento)'}
+Prueba tokenizer: ['▁Hola', '▁Amazon']
+Truncados a 128: train 2.36% test 2.25%
+Reentreno final con 51000 filas durante 3 épocas
+Some weights of XLMRobertaForSequenceClassification were not initialized from the model checkpoint at C:\Users\alenk\Desktop\TP2\Mejora_20261129_BETO\modelos\preentrenado_xlm-roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+final ep1 300/3453 loss 1.0694 221s (~42.5 min/época) VRAM max 2.63 GB
+final ep1 600/3453 loss 0.9485 446s (~42.7 min/época) VRAM max 2.64 GB
+final ep1 900/3453 loss 0.8656 651s (~41.6 min/época) VRAM max 2.64 GB
+final ep1 1200/3453 loss 0.8236 880s (~42.2 min/época) VRAM max 2.64 GB
+final ep1 1500/3453 loss 0.7962 1096s (~42.0 min/época) VRAM max 2.64 GB
+final ep1 1800/3453 loss 0.7715 1305s (~41.7 min/época) VRAM max 2.64 GB
+final ep1 2100/3453 loss 0.7531 1510s (~41.4 min/época) VRAM max 2.64 GB
+final ep1 2400/3453 loss 0.7401 1726s (~41.4 min/época) VRAM max 2.64 GB
+final ep1 2700/3453 loss 0.7272 1942s (~41.4 min/época) VRAM max 2.64 GB
+final ep1 3000/3453 loss 0.7193 2168s (~41.6 min/época) VRAM max 2.64 GB
+final ep1 3300/3453 loss 0.7094 2385s (~41.6 min/época) VRAM max 2.64 GB
+final {'epoch': 1, 'loss': 0.7047294748209626, 'seconds': 2501.842215800003}
+final ep2 300/3448 loss 0.5641 223s (~42.6 min/época) VRAM max 2.64 GB
+final ep2 600/3448 loss 0.5682 449s (~43.0 min/época) VRAM max 2.64 GB
+final ep2 900/3448 loss 0.5689 671s (~42.9 min/época) VRAM max 2.64 GB
+final ep2 1200/3448 loss 0.5650 889s (~42.6 min/época) VRAM max 2.64 GB
+final ep2 1500/3448 loss 0.5675 1121s (~42.9 min/época) VRAM max 2.64 GB
+final ep2 1800/3448 loss 0.5712 1333s (~42.6 min/época) VRAM max 2.64 GB
+final ep2 2100/3448 loss 0.5698 1547s (~42.3 min/época) VRAM max 2.64 GB
+final ep2 2400/3448 loss 0.5673 1766s (~42.3 min/época) VRAM max 2.64 GB
+final ep2 2700/3448 loss 0.5663 1982s (~42.2 min/época) VRAM max 2.64 GB
+final ep2 3000/3448 loss 0.5665 2199s (~42.1 min/época) VRAM max 2.64 GB
+final ep2 3300/3448 loss 0.5651 2422s (~42.2 min/época) VRAM max 2.64 GB
+final {'epoch': 2, 'loss': 0.5644184737082726, 'seconds': 2526.6719873}
+final ep3 300/3447 loss 0.4860 213s (~40.8 min/época) VRAM max 2.64 GB
+final ep3 600/3447 loss 0.5010 435s (~41.6 min/época) VRAM max 2.64 GB
+final ep3 900/3447 loss 0.5021 650s (~41.5 min/época) VRAM max 2.64 GB
+final ep3 1200/3447 loss 0.4999 875s (~41.9 min/época) VRAM max 2.64 GB
+final ep3 1500/3447 loss 0.4998 1100s (~42.1 min/época) VRAM max 2.64 GB
+final ep3 1800/3447 loss 0.5025 1327s (~42.4 min/época) VRAM max 2.64 GB
+final ep3 2100/3447 loss 0.5000 1547s (~42.3 min/época) VRAM max 2.64 GB
+final ep3 2400/3447 loss 0.5002 1766s (~42.3 min/época) VRAM max 2.64 GB
+final ep3 2700/3447 loss 0.4986 1983s (~42.2 min/época) VRAM max 2.64 GB
+final ep3 3000/3447 loss 0.4992 2190s (~41.9 min/época) VRAM max 2.64 GB
+final ep3 3300/3447 loss 0.4998 2404s (~41.8 min/época) VRAM max 2.64 GB
+final {'epoch': 3, 'loss': 0.5004902934514511, 'seconds': 2513.7406131999996}
+Predicción final de test lista: p_test.npy
+SALIDA 0 s�b 28/11/2026 21:48:58,37 

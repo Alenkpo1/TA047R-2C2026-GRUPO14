@@ -1,0 +1,141 @@
+{
+  "model": "XGBoost",
+  "run_date": "2026-11-01",
+  "seed": 2026,
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "3.0.1",
+    "scipy": "1.16.2",
+    "sklearn": "1.7.2",
+    "joblib": "1.6.0",
+    "xgboost": "3.0.5"
+  },
+  "development_rows": 40810,
+  "local_test_rows": 10190,
+  "cv_summary": [
+    {
+      "model": "XGBoost",
+      "representation": "BoW",
+      "f1_cv": 0.6283049487654376,
+      "std_cv": 0.0021256984678434333,
+      "train_f1_cv": 0.7740710042171214,
+      "search_seconds": 276.23938369999814,
+      "best_params": {
+        "model__max_depth": 6,
+        "model__n_estimators": 600
+      }
+    },
+    {
+      "model": "XGBoost",
+      "representation": "TFIDF",
+      "f1_cv": 0.626420936848425,
+      "std_cv": 0.0016638104708712378,
+      "train_f1_cv": 0.8119472582556009,
+      "search_seconds": 1353.6161307000002,
+      "best_params": {
+        "model__max_depth": 6,
+        "model__n_estimators": 600
+      }
+    }
+  ],
+  "metric": {
+    "model": "XGBoost",
+    "representation": "BoW",
+    "f1_cv": 0.6283049487654376,
+    "f1_test": 0.644286450533924,
+    "precision_test": 0.6640374903864643,
+    "recall_test": 0.6471777711446763,
+    "accuracy_test": 0.7270853778213935,
+    "search_seconds": 276.23938369999814,
+    "prediction_seconds": 0.6108745999990788,
+    "best_params": {
+      "model__max_depth": 6,
+      "model__n_estimators": 600
+    },
+    "fixed_params": {
+      "objective": "multi:softprob",
+      "num_class": 3,
+      "eval_metric": "mlogloss",
+      "learning_rate": 0.1,
+      "min_child_weight": 3,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85,
+      "reg_lambda": 3,
+      "tree_method": "hist",
+      "max_bin": 64,
+      "device": "cpu",
+      "n_jobs": 8,
+      "random_state": 2026,
+      "verbosity": 0
+    },
+    "confusion_matrix": [
+      [
+        3453,
+        287,
+        358
+      ],
+      [
+        799,
+        525,
+        647
+      ],
+      [
+        400,
+        290,
+        3431
+      ]
+    ],
+    "class_report": {
+      "0": {
+        "precision": 0.7422613929492692,
+        "recall": 0.842606149341142,
+        "f1-score": 0.7892571428571429,
+        "support": 4098.0
+      },
+      "1": {
+        "precision": 0.4764065335753176,
+        "recall": 0.2663622526636225,
+        "f1-score": 0.3416856492027335,
+        "support": 1971.0
+      },
+      "2": {
+        "precision": 0.7734445446348062,
+        "recall": 0.8325649114292647,
+        "f1-score": 0.8019165595418956,
+        "support": 4121.0
+      },
+      "accuracy": 0.7270853778213935,
+      "macro avg": {
+        "precision": 0.6640374903864643,
+        "recall": 0.6471777711446763,
+        "f1-score": 0.644286450533924,
+        "support": 10190.0
+      },
+      "weighted avg": {
+        "precision": 0.7034494047520209,
+        "recall": 0.7270853778213935,
+        "f1-score": 0.7078053314896282,
+        "support": 10190.0
+      }
+    },
+    "kaggle_score": null
+  },
+  "final_model": {
+    "model": "XGBoost",
+    "fit_seconds": 38.70838849999927,
+    "prediction_counts": {
+      "0": 3861,
+      "1": 927,
+      "2": 3712
+    },
+    "csv": "submission_xgboost.csv",
+    "csv_sha256": "ff98a70039915765493153a2c68fa32bb77b5e7571f5c12fef26e98de6ec919f",
+    "model_bytes": 1596790
+  },
+  "source_sha256": {
+    "train.csv": "6e4cec5263135da7d7930aeacf111c8caa28caba732e60919bf527a8990e82ae",
+    "test.csv": "96871edd7e7b761ccd40ef247b6b850fa09db5eba1193ad2a80959377fcc3031",
+    "sample_submission.csv": "4d8ed83295c5cb8ec3a3a1e1db084524e106fc7dfada7b0ae2bad011dce2dd99"
+  },
+  "partition_sha256": "8f9580dd09c5788d44268911255aefc6868765d15ee3863363e92f82e5d607e1"
+}

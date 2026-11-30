@@ -1,0 +1,52 @@
+{
+  "actualizado": "2026-11-29",
+  "fuente": "Tablero de submissions del equipo en Kaggle; los CSV de XGBoost y GRU se verificaron por SHA-256 contra los descargados en resultados/verificacion_kaggle/",
+  "correcciones": "0.67300 (XGBoost) y 0.68096 (GRU) corresponden a la variante de la compañera (variante_companera/); 0.69239 corresponde a submission_rn_.csv de otro integrante, un modelo distinto.",
+  "scores": [
+    {
+      "model": "NaiveBayes",
+      "file": "submission_naive_bayes.csv",
+      "public_f1_macro": 0.65792
+    },
+    {
+      "model": "RandomForest",
+      "file": "submission_random_forest.csv",
+      "public_f1_macro": 0.63999
+    },
+    {
+      "model": "XGBoost",
+      "file": "submission_xgboost.csv",
+      "public_f1_macro": 0.63808
+    },
+    {
+      "model": "RedNeuronal",
+      "file": "submission_red_neuronal.csv",
+      "public_f1_macro": 0.68322
+    },
+    {
+      "model": "Ensamble",
+      "file": "submission_ensamble.csv",
+      "public_f1_macro": 0.69116
+    },
+    {
+      "model": "Mezcla ALBERT Base",
+      "file": "submission_mejora_albert_base.csv",
+      "public_f1_macro": 0.72989
+    },
+    {
+      "model": "Mezcla RoBERTuito",
+      "file": "submission_ensamble_20261128.csv",
+      "public_f1_macro": 0.72997
+    },
+    {
+      "model": "Mezcla XLM-R base",
+      "file": "submission_xlmr.csv",
+      "public_f1_macro": 0.73003
+    },
+    {
+      "model": "Ensamble final XLM-R large",
+      "file": "submission_xlmr_large_mezcla.csv",
+      "public_f1_macro": 0.74764
+    }
+  ]
+}

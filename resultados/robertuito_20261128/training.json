@@ -1,0 +1,66 @@
+{
+  "model_id": "pysentimiento/robertuito-sentiment-analysis",
+  "revision": "a2cc0f67ebd705c55191e25a05ba23d885fcc09b",
+  "source_url": "https://huggingface.co/pysentimiento/robertuito-sentiment-analysis",
+  "config": {
+    "max_tokens": 128,
+    "frozen_layers": 6,
+    "batch_limit": 32,
+    "token_budget": 1536,
+    "lr": 2e-05,
+    "epochs": 4,
+    "warmup_fraction": 0.06,
+    "class_weights": [
+      1.0,
+      1.42,
+      1.0
+    ],
+    "weight_decay": 0.01,
+    "seed": 20261128
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.653069606417271,
+      "seconds": 147.04018300000462,
+      "f1_macro": 0.7058768354128834
+    },
+    {
+      "epoch": 2,
+      "loss": 0.5602517364548563,
+      "seconds": 142.85737130000052,
+      "f1_macro": 0.7055561543714735
+    },
+    {
+      "epoch": 3,
+      "loss": 0.49160392743515324,
+      "seconds": 142.65567549999832,
+      "f1_macro": 0.7072185677646772
+    },
+    {
+      "epoch": 4,
+      "loss": 0.42948910877655405,
+      "seconds": 139.52100919999793,
+      "f1_macro": 0.7061549098383564
+    }
+  ],
+  "best_epoch": 3,
+  "dev_rows": 13618,
+  "fit_rows": 27192,
+  "hold_rows": 10190,
+  "final_rows": 51000,
+  "labels": [
+    "NEG",
+    "NEU",
+    "POS"
+  ],
+  "partition_sha256": "8f9580dd09c5788d44268911255aefc6868765d15ee3863363e92f82e5d607e1",
+  "identity": {
+    "train": "6e4cec5263135da7d7930aeacf111c8caa28caba732e60919bf527a8990e82ae",
+    "test": "96871edd7e7b761ccd40ef247b6b850fa09db5eba1193ad2a80959377fcc3031",
+    "weights": "dd3826c93c1fb39e3aca178e133ec8de9e10cb800d00feea68431e70e677a1ed",
+    "layers": 6,
+    "max_length": 128,
+    "revision": "a2cc0f67ebd705c55191e25a05ba23d885fcc09b"
+  }
+}

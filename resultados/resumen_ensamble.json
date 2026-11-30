@@ -1,0 +1,150 @@
+{
+  "model": "Ensamble",
+  "run_date": "2026-11-14",
+  "source_sha256": {
+    "train.csv": "6e4cec5263135da7d7930aeacf111c8caa28caba732e60919bf527a8990e82ae",
+    "test.csv": "96871edd7e7b761ccd40ef247b6b850fa09db5eba1193ad2a80959377fcc3031",
+    "sample_submission.csv": "4d8ed83295c5cb8ec3a3a1e1db084524e106fc7dfada7b0ae2bad011dce2dd99"
+  },
+  "partition_sha256": "8f9580dd09c5788d44268911255aefc6868765d15ee3863363e92f82e5d607e1",
+  "source_model_sha256": {
+    "modelos\\NaiveBayes_BoW_cv.joblib": "fe1381091715a89b248bc687a776acdfbaa0a4b967b8be34c6142efc29bc054a",
+    "modelos\\NaiveBayes_evaluacion_local.joblib": "fe1381091715a89b248bc687a776acdfbaa0a4b967b8be34c6142efc29bc054a",
+    "modelos\\NaiveBayes_final.joblib": "09ddb04265bdf8531f4b0f4f3d91ebd9b601e234aae6fdc461dc83d2ead4fc37",
+    "modelos\\NaiveBayes_TFIDF_cv.joblib": "750de08bbdad3ddec92ebeffe0462575be3c4679f086bc996089e8651b36978f",
+    "modelos\\RandomForest_BoW_cv.joblib": "39554dd2a4bd420704082e9df72956262df96a4ed9ab812df9a780d207d828a5",
+    "modelos\\RandomForest_evaluacion_local.joblib": "39554dd2a4bd420704082e9df72956262df96a4ed9ab812df9a780d207d828a5",
+    "modelos\\RandomForest_final.joblib": "f527340b860388482e5db62468b64f84d1d2f5875493353058aeabcd7d53f5a8",
+    "modelos\\RandomForest_TFIDF_cv.joblib": "00120aca051c3625250417419fc44216823166e07329fdd83b52af629962199c",
+    "modelos\\RedNeuronal_A_fold0.joblib": "912ce4391fe4a84723ff76d744413f1f8c61cf97cd1ff2d4977184059d92d869",
+    "modelos\\RedNeuronal_A_fold1.joblib": "03004a19ffe38fd56670c8f28d82951c108d5661314a1cfa9e80a9be22c04faf",
+    "modelos\\RedNeuronal_A_fold2.joblib": "c27e15901e2199ec88d31502a9cf4690f9aa522792be875cd8e12783d6fc1307",
+    "modelos\\RedNeuronal_B_fold0.joblib": "7740e6b107c357c44ad99480690b4a76ae49dc4b45eb994befc1ef72810a8ee5",
+    "modelos\\RedNeuronal_B_fold1.joblib": "f24770eed2d067e89924e80b444fe50af7af48918bcf454f567456fa00847b51",
+    "modelos\\RedNeuronal_B_fold2.joblib": "7e646499a78557a32f8913b71ff1c7188ee9ab6d5c1371ab3d6dd21f1b663652",
+    "modelos\\RedNeuronal_evaluacion_local.joblib": "25bbeb6ac66fd94d5f1689757b82c85e4c36dbf2f6530f07d40863ff73017f0a",
+    "modelos\\RedNeuronal_final.joblib": "1dc15e44ccc7dca6d244304c7af2e61e9e5e872e3a46d40139ad4627c6404c69",
+    "modelos\\XGBoost_BoW_cv.joblib": "09c37608c00f7bcdb14e3a7343556a398d98fe8ea517bad5e70d0a4eb25e7971",
+    "modelos\\XGBoost_evaluacion_local.joblib": "09c37608c00f7bcdb14e3a7343556a398d98fe8ea517bad5e70d0a4eb25e7971",
+    "modelos\\XGBoost_final.joblib": "968e7cec7506c79cdc96cbba9190fd89109be6d6b5619f0523184c648ea6fcdb",
+    "modelos\\XGBoost_TFIDF_cv.joblib": "13f8d3531a8a75084571b9e50667de963a931315a3a5c3322bfd3a629eba7ab7"
+  },
+  "metric": {
+    "model": "Ensamble",
+    "representation": "SoftVoting",
+    "f1_cv": 0.670833149773116,
+    "f1_test": 0.6876656913578585,
+    "precision_test": 0.6883060908875929,
+    "recall_test": 0.6879617563118643,
+    "accuracy_test": 0.736702649656526,
+    "search_seconds": 82.10262469999725,
+    "prediction_seconds": 1.5937081000010949,
+    "best_params": {
+      "NaiveBayes": 1,
+      "RandomForest": 1,
+      "XGBoost": 1,
+      "RedNeuronal": 3
+    },
+    "confusion_matrix": [
+      [
+        3335,
+        604,
+        159
+      ],
+      [
+        643,
+        898,
+        430
+      ],
+      [
+        285,
+        562,
+        3274
+      ]
+    ],
+    "class_report": {
+      "0": {
+        "precision": 0.782312925170068,
+        "recall": 0.8138116154221572,
+        "f1-score": 0.7977514651357493,
+        "support": 4098.0
+      },
+      "1": {
+        "precision": 0.43507751937984496,
+        "recall": 0.45560629122272955,
+        "f1-score": 0.44510532837670386,
+        "support": 1971.0
+      },
+      "2": {
+        "precision": 0.8475278281128656,
+        "recall": 0.7944673622907061,
+        "f1-score": 0.8201402805611222,
+        "support": 4121.0
+      },
+      "accuracy": 0.736702649656526,
+      "macro avg": {
+        "precision": 0.6883060908875929,
+        "recall": 0.6879617563118643,
+        "f1-score": 0.6876656913578585,
+        "support": 10190.0
+      },
+      "weighted avg": {
+        "precision": 0.7415228986945763,
+        "recall": 0.736702649656526,
+        "f1-score": 0.7385953093767584,
+        "support": 10190.0
+      }
+    },
+    "kaggle_score": null
+  },
+  "final_model": {
+    "model": "Ensamble",
+    "fit_seconds": 2.554254499998933,
+    "fit_note": "Reutilización de cuatro modelos finales previamente ajustados; tiempo de ensamblado, no reentrenamiento",
+    "prediction_counts": {
+      "0": 3375,
+      "2": 3218,
+      "1": 1907
+    },
+    "csv": "submission_ensamble.csv",
+    "csv_sha256": "95f051d89c3af7c7e39844720b1c96900453cf0728582008bce6e23383040d1a",
+    "model_bytes": 43135178
+  },
+  "cv_summary": [
+    {
+      "model": "Ensamble",
+      "representation": "SoftVoting",
+      "f1_cv": 0.670833149773116,
+      "std_cv": 0.001401727321438967,
+      "search_seconds": 82.10262469999725,
+      "best_params": {
+        "NaiveBayes": 1,
+        "RandomForest": 1,
+        "XGBoost": 1,
+        "RedNeuronal": 3
+      }
+    }
+  ],
+  "selection": {
+    "NaiveBayes": 1,
+    "RandomForest": 1,
+    "XGBoost": 1,
+    "RedNeuronal": 3,
+    "f1_cv": 0.670833149773116,
+    "std_cv": 0.001401727321438967,
+    "f1_oof": 0.6708758769399017,
+    "fold_scores": [
+      0.6693994852917659,
+      0.6703643539769731,
+      0.6727356100506091
+    ],
+    "weight_sum": 6
+  },
+  "candidates": 179,
+  "weights": {
+    "NaiveBayes": 1,
+    "RandomForest": 1,
+    "XGBoost": 1,
+    "RedNeuronal": 3
+  }
+}

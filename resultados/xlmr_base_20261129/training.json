@@ -1,0 +1,89 @@
+{
+  "checkpoint": {
+    "model_id": "FacebookAI/xlm-roberta-base",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "url": "https://huggingface.co/FacebookAI/xlm-roberta-base/tree/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "supervision": "solo preentrenamiento sin etiquetas (sin ajuste de sentimiento)"
+  },
+  "config": {
+    "stage": "dev",
+    "root": "C:\\Users\\alenk\\Desktop\\TP2\\Entrega_NB_RF",
+    "run": "C:\\Users\\alenk\\Desktop\\TP2\\Mejora_20261129_BETO\\resultados_xlm-roberta-base",
+    "model_id": "FacebookAI/xlm-roberta-base",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "pretrained": "C:\\Users\\alenk\\Desktop\\TP2\\Mejora_20261129_BETO\\modelos\\preentrenado_xlm-roberta-base",
+    "max_tokens": 128,
+    "lr": 2e-05,
+    "epochs": 3,
+    "batch_limit": 16,
+    "token_budget": 1024,
+    "accum": 2,
+    "warmup": 0.06,
+    "weight_decay": 0.01,
+    "class_weights": [
+      1.0,
+      1.42,
+      1.0
+    ],
+    "seed": 20261128,
+    "abort_below": 0.69,
+    "grad_ckpt": false,
+    "freeze_emb": true,
+    "device": "cuda"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.7384900322233543,
+      "seconds": 1332.9227711999993,
+      "f1_macro": 0.6965269166477427
+    },
+    {
+      "epoch": 2,
+      "loss": 0.5829447062564609,
+      "seconds": 1314.1209574999993,
+      "f1_macro": 0.7019146126801491
+    },
+    {
+      "epoch": 3,
+      "loss": 0.5038306573547585,
+      "seconds": 1316.9068105000006,
+      "f1_macro": 0.714191469405734
+    }
+  ],
+  "best_epoch": 3,
+  "best_dev_f1": 0.714191469405734,
+  "fit_rows": 27192,
+  "dev_rows": 13618,
+  "hold_rows": 10190,
+  "hold_f1_solo": 0.7250600062631788,
+  "control": {
+    "robertuito_solo_dev": 0.7072185677646772,
+    "robertuito_solo_hold": 0.7191901165202129,
+    "mezcla_actual_hold": 0.7261016489059484
+  },
+  "partition_sha256": "8f9580dd09c5788d44268911255aefc6868765d15ee3863363e92f82e5d607e1",
+  "train_sha256": "6e4cec5263135da7d7930aeacf111c8caa28caba732e60919bf527a8990e82ae",
+  "test_sha256": "96871edd7e7b761ccd40ef247b6b850fa09db5eba1193ad2a80959377fcc3031",
+  "final": {
+    "epochs": 3,
+    "rows": 51000,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.7047294748209626,
+        "seconds": 2501.842215800003
+      },
+      {
+        "epoch": 2,
+        "loss": 0.5644184737082726,
+        "seconds": 2526.6719873
+      },
+      {
+        "epoch": 3,
+        "loss": 0.5004902934514511,
+        "seconds": 2513.7406131999996
+      }
+    ]
+  }
+}

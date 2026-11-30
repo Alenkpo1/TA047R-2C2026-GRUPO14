@@ -1,0 +1,43 @@
+[
+  {
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.7565956312212814,
+        "seconds": 280.4097608000002,
+        "val_f1_macro": 0.7013473056125775
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.6059832625829777,
+        "seconds": 275.9749415999995,
+        "val_f1_macro": 0.7062126864798608
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.5002513287310023,
+        "seconds": 272.4203136999995,
+        "val_f1_macro": 0.7048207980300498
+      }
+    ],
+    "best_epoch": 2,
+    "best_val_f1": 0.7062126864798608,
+    "fit_seconds": 970.0465823000004,
+    "device": "cuda",
+    "parameters": 11813891,
+    "trial": 0,
+    "config": {
+      "learning_rate": 3e-05,
+      "max_length": 96,
+      "batch_size": 8,
+      "accumulation": 4,
+      "class_weights": [
+        1.0,
+        2.0,
+        1.0
+      ],
+      "epochs": 3
+    },
+    "path": "ALBERT_busqueda_0.joblib"
+  }
+]

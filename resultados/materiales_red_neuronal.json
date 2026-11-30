@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Redes recurrentes.pptx",
+    "path": "C:\\Users\\alenk\\Desktop\\Nueva carpeta\\Redes recurrentes.pptx",
+    "sha256": "83d4a236e46d4817915bb687a50413900e51297b062d5b68a67900118a3c60eb",
+    "relevant_slides": [
+      8,
+      19,
+      24,
+      25,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ]
+  },
+  {
+    "name": "Introducción a las redes de aprendizaje profundo.pptx",
+    "path": "C:\\Users\\alenk\\Desktop\\Nueva carpeta\\Introducción a las redes de aprendizaje profundo.pptx",
+    "sha256": "4318ef54aaee60c150814777dece99b13967b7d15940f3184b3071a100d36e5e",
+    "relevant_slides": [
+      7,
+      43,
+      48
+    ]
+  }
+]

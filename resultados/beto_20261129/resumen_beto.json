@@ -1,0 +1,132 @@
+{
+  "usa_modelo_final_para_test": false,
+  "control": {
+    "mezcla_actual_dev_mitades": 0.7198386831719331,
+    "mezcla_actual_hold": 0.7261016489059484,
+    "robertuito_solo_dev": 0.7072185677646772,
+    "robertuito_solo_hold": 0.7191901165202129,
+    "mezcla_sin_beto_misma_grilla": {
+      "pesos": [
+        0.0,
+        0.4,
+        0.4,
+        0.2
+      ],
+      "mult": 1.1,
+      "dev_mitades": 0.7199318303411875,
+      "hold": 0.728832697131948
+    }
+  },
+  "beto_solo": {
+    "dev": 0.7060940726280194,
+    "hold": 0.7213688911464581,
+    "hold_por_clase_y_matriz": [
+      [
+        0.821,
+        0.48342,
+        0.85969
+      ],
+      [
+        [
+          3284,
+          710,
+          104
+        ],
+        [
+          514,
+          1013,
+          444
+        ],
+        [
+          104,
+          497,
+          3520
+        ]
+      ]
+    ]
+  },
+  "vs_robertuito_hold": {
+    "desacuerdo": 0.13562315996074584,
+    "beto_corrige": 625,
+    "beto_rompe": 624
+  },
+  "mezcla_elegida": {
+    "pesos_BETO_RoBERTuito_ALBERT_logistica": [
+      0.3,
+      0.2,
+      0.4,
+      0.1
+    ],
+    "multiplicador_neutro": 1.2,
+    "dev_mitades": 0.7213051397996602,
+    "candidatas": 888,
+    "hold": 0.7320725737349343,
+    "hold_por_clase_y_matriz": [
+      [
+        0.81809,
+        0.51476,
+        0.86336
+      ],
+      [
+        [
+          3193,
+          835,
+          70
+        ],
+        [
+          427,
+          1168,
+          376
+        ],
+        [
+          88,
+          564,
+          3469
+        ]
+      ]
+    ]
+  },
+  "beto_solo_mult": {
+    "mult": 1.5,
+    "dev_mitades": 0.710565977614612,
+    "hold": 0.7210970217521181
+  },
+  "bootstrap_mezcla_vs_sin_beto": {
+    "p_mejora": 0.8995,
+    "dif_media": 0.0032047444464374554,
+    "ic90": [
+      -0.0008452312445071274,
+      0.007212727050010126
+    ]
+  },
+  "bootstrap_mezcla_vs_actual": {
+    "p_mejora": 0.995,
+    "dif_media": 0.005959562362109729,
+    "ic90": [
+      0.001997776767428683,
+      0.009955721276631383
+    ]
+  },
+  "bootstrap_beto_solo_vs_actual": {
+    "p_mejora": 0.0915,
+    "dif_media": -0.004763217085169143,
+    "ic90": [
+      -0.01051240389135778,
+      0.0009438269900358658
+    ]
+  },
+  "decision": {
+    "criterio_dev": false,
+    "criterio_bootstrap": false,
+    "pasa": false
+  },
+  "duplicados_test": {
+    "coinciden": 40,
+    "cambian": 3
+  },
+  "cambios_vs_csv_28nov": {
+    "submission_beto_mezcla.csv": 400,
+    "submission_beto_solo.csv": 906,
+    "submission_beto_mezcla_dups.csv": 403
+  }
+}

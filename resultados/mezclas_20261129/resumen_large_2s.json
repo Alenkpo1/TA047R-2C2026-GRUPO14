@@ -1,0 +1,84 @@
+{
+  "componentes": [
+    "resultados_xlmr_large_2s",
+    "RoBERTuito",
+    "ALBERT",
+    "logistica"
+  ],
+  "test_de_modelo_final": {
+    "resultados_xlmr_large_2s": true
+  },
+  "solos": {
+    "resultados_xlmr_large_2s": {
+      "dev": 0.7254345411826213,
+      "hold": 0.740296974880119,
+      "hold_por_clase": [
+        0.83756,
+        0.50595,
+        0.87738
+      ]
+    }
+  },
+  "con_nuevos": {
+    "pesos": {
+      "resultados_xlmr_large_2s": 0.8,
+      "RoBERTuito": 0.0,
+      "ALBERT": 0.0,
+      "logistica": 0.2
+    },
+    "mult": 1.3,
+    "dev_mitades": 0.7332858591117901,
+    "candidatas": 1760,
+    "hold": 0.7414308486603102,
+    "hold_por_clase": [
+      0.83001,
+      0.5207,
+      0.87358
+    ]
+  },
+  "sin_nuevos": {
+    "pesos": {
+      "resultados_xlmr_large_2s": 0.0,
+      "RoBERTuito": 0.4,
+      "ALBERT": 0.4,
+      "logistica": 0.2
+    },
+    "mult": 1.1,
+    "dev_mitades": 0.7199318303411875,
+    "candidatas": 528,
+    "hold": 0.728832697131948
+  },
+  "actual_28nov": {
+    "hold": 0.7261016489059484
+  },
+  "boot_vs_sin_nuevos": {
+    "p_mejora": 1.0,
+    "dif_media": 0.012614565453806605,
+    "ic90": [
+      0.006544416708652456,
+      0.018474915142296905
+    ]
+  },
+  "boot_vs_actual": {
+    "p_mejora": 1.0,
+    "dif_media": 0.015277107108735803,
+    "ic90": [
+      0.009295812023743615,
+      0.021229355763607072
+    ]
+  },
+  "decision": {
+    "dev": true,
+    "bootstrap": true,
+    "pasa": true
+  },
+  "csv": {
+    "archivo": "submission_large_2s.csv",
+    "cambios_vs_28nov": 868,
+    "conteo": [
+      3234,
+      2013,
+      3253
+    ]
+  }
+}

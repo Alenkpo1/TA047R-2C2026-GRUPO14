@@ -1,0 +1,6 @@
+inicio s b 28/11/2026 18:03:50,26 
+Checkpoint: {'model_id': 'dccuchile/bert-base-spanish-wwm-cased', 'revision': 'c4d86612f51b4f46759c8390d1798c2febe71b93', 'url': 'https://huggingface.co/dccuchile/bert-base-spanish-wwm-cased/tree/c4d86612f51b4f46759c8390d1798c2febe71b93', 'supervision': 'solo preentrenamiento sin etiquetas (sin ajuste de sentimiento)'}
+Prueba tokenizer: ['Hola', 'Amaz', '##on']
+Truncados a 128: train 2.14% test 1.80%
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at C:\Users\alenk\Desktop\TP2\Mejora_20261129_BETO\modelos\preentrenado and are newly initialized: ['bert.pooler.dense.bias', 'bert.pooler.dense.weight', 'classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.

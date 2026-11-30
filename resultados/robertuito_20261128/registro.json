@@ -1,0 +1,90 @@
+{
+  "fecha": "2026-11-28",
+  "grupo": 14,
+  "etiqueta_corta": "Ensamble con RoBERTuito",
+  "subtitulo": "Transferencia de un clasificador en español y combinación con modelos previos",
+  "source_model": "pysentimiento/robertuito-sentiment-analysis",
+  "source_url": "https://huggingface.co/pysentimiento/robertuito-sentiment-analysis/tree/a2cc0f67ebd705c55191e25a05ba23d885fcc09b",
+  "revision": "a2cc0f67ebd705c55191e25a05ba23d885fcc09b",
+  "metodo": [
+    "Se transfirió RoBERTuito, preentrenado con tuits y ajustado en sentimiento con tuits en español de TASS 2020. Se conservaron los embeddings y las primeras 6 capas. Las restantes y la cabeza de clasificación se ajustaron con reseñas de Amazon de hasta 128 tokens. La función de pérdida dio peso 1,42 a la clase neutra.",
+    "Se ajustó con 27.192 reseñas y se eligió la época 3 en otras 13.618. En ese mismo conjunto se eligió la mezcla por el F1 macro medio de dos mitades agrupadas por texto. El ajuste final usó 51.000 reseñas etiquetadas.",
+    "Se combinaron las probabilidades de RoBERTuito 50%, ALBERT 45%, regresión logística 5%. Antes de asignar la etiqueta, se multiplicó por 1,2 la probabilidad de la clase neutra."
+  ],
+  "lectura": "La diferencia de F1 macro frente al ensamble anterior fue de +0,00744 en la evaluación local. El menor F1 correspondió a la clase neutra (0,50165). Se usaron 10.190 reseñas de seguimiento que ya se habían evaluado en experimentos anteriores.",
+  "dev_f1": 0.7198520083327086,
+  "baseline_dev": 0.7088608180598085,
+  "baseline_hold": 0.7186601391093747,
+  "solo_dev": 0.7072185677646772,
+  "solo_robertuito": 0.7191901165202129,
+  "hold": {
+    "macro_f1": 0.7261016489059484,
+    "macro_precision": 0.7285248457140643,
+    "macro_recall": 0.7312368750914514,
+    "accuracy": 0.7635917566241414,
+    "rows": 10190
+  },
+  "per_class": [
+    {
+      "precision": 0.8595641646489104,
+      "recall": 0.7796486090775988,
+      "f1": 0.817658349328215,
+      "support": 4098
+    },
+    {
+      "precision": 0.4434918160561185,
+      "recall": 0.5773718924403856,
+      "f1": 0.5016530747189772,
+      "support": 1971
+    },
+    {
+      "precision": 0.882518556437164,
+      "recall": 0.8366901237563699,
+      "f1": 0.8589935226706528,
+      "support": 4121
+    }
+  ],
+  "matriz_confusion": [
+    [
+      3195,
+      838,
+      65
+    ],
+    [
+      439,
+      1138,
+      394
+    ],
+    [
+      83,
+      590,
+      3448
+    ]
+  ],
+  "pesos": {
+    "nuevo": 0.5,
+    "ALBERT": 0.45,
+    "GRU": 0.0,
+    "logistica": 0.05
+  },
+  "multiplicador_neutro": 1.2,
+  "candidatas": 816,
+  "f1_cruzado_mitades": 0.7162168971232407,
+  "kfold_historico_sha256": "8f9580dd09c5788d44268911255aefc6868765d15ee3863363e92f82e5d607e1",
+  "archivo": "submission_ensamble_20261128.csv",
+  "sha256": "efe53bdc82b22c6f63b8d3fda87bb7e7b7656438b15faeefe2def87a9ebfde6b",
+  "filas": 8500,
+  "cambios_frente_csv_anterior": 672,
+  "kaggle": {
+    "publico_nuevo": 0.72997,
+    "privado_nuevo": null,
+    "estado": "Puntaje público 0.72997, verificado en el historial de envíos del equipo el 28/11/2026",
+    "captura_del_grupo": {
+      "lider": "Bambú",
+      "puntaje_lider": 0.75244,
+      "grupo_14_mejor": 0.73692,
+      "grupo_14_ultimo": 0.73547,
+      "archivo_origen_ultimo": null
+    }
+  }
+}

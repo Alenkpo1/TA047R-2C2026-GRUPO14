@@ -1,0 +1,67 @@
+{
+  "checkpoint": {
+    "model_id": "dccuchile/bert-base-spanish-wwm-cased",
+    "revision": "c4d86612f51b4f46759c8390d1798c2febe71b93",
+    "url": "https://huggingface.co/dccuchile/bert-base-spanish-wwm-cased/tree/c4d86612f51b4f46759c8390d1798c2febe71b93",
+    "supervision": "solo preentrenamiento sin etiquetas (sin ajuste de sentimiento)"
+  },
+  "config": {
+    "stage": "dev",
+    "root": "C:\\Users\\alenk\\Desktop\\TP2\\Entrega_NB_RF",
+    "run": "C:\\Users\\alenk\\Desktop\\TP2\\Mejora_20261129_BETO\\resultados",
+    "model_id": "dccuchile/bert-base-spanish-wwm-cased",
+    "pretrained": "C:\\Users\\alenk\\Desktop\\TP2\\Mejora_20261129_BETO\\modelos\\preentrenado",
+    "max_tokens": 128,
+    "lr": 3e-05,
+    "epochs": 3,
+    "batch_limit": 16,
+    "token_budget": 1024,
+    "accum": 2,
+    "warmup": 0.06,
+    "weight_decay": 0.01,
+    "class_weights": [
+      1.0,
+      1.42,
+      1.0
+    ],
+    "seed": 20261128,
+    "abort_below": 0.7,
+    "grad_ckpt": false,
+    "freeze_emb": false,
+    "device": "cuda"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.6868775095474922,
+      "seconds": 1296.9971585000003,
+      "f1_macro": 0.6804696541329179
+    },
+    {
+      "epoch": 2,
+      "loss": 0.5107797400823452,
+      "seconds": 1272.8048791,
+      "f1_macro": 0.7060940726280194
+    },
+    {
+      "epoch": 3,
+      "loss": 0.3613970489885318,
+      "seconds": 1272.6613527999998,
+      "f1_macro": 0.7058113668977329
+    }
+  ],
+  "best_epoch": 2,
+  "best_dev_f1": 0.7060940726280194,
+  "fit_rows": 27192,
+  "dev_rows": 13618,
+  "hold_rows": 10190,
+  "hold_f1_solo": 0.7213688911464581,
+  "control": {
+    "robertuito_solo_dev": 0.7072185677646772,
+    "robertuito_solo_hold": 0.7191901165202129,
+    "mezcla_actual_hold": 0.7261016489059484
+  },
+  "partition_sha256": "8f9580dd09c5788d44268911255aefc6868765d15ee3863363e92f82e5d607e1",
+  "train_sha256": "6e4cec5263135da7d7930aeacf111c8caa28caba732e60919bf527a8990e82ae",
+  "test_sha256": "96871edd7e7b761ccd40ef247b6b850fa09db5eba1193ad2a80959377fcc3031"
+}

@@ -1,0 +1,116 @@
+{
+  "fuente": "Transcripto del log de ejecución del notebook privado del equipo en Kaggle (notebook384eacd656), versiones 1 y 2, GPU 2 x T4. Las predicciones por época se descargaron del output de cada versión.",
+  "version_1": {
+    "semilla": 20261128,
+    "epocas": 3,
+    "duracion_s": 1815.9,
+    "script": "src/transformers_20261129/kaggle/xlmr_large_kaggle.py",
+    "celda": "src/transformers_20261129/kaggle/celda_kaggle.py",
+    "dev": [
+      {
+        "epoch": 1,
+        "loss": 0.7296745626016058,
+        "f1_dev": 0.708807968302338,
+        "seconds": 302.7330729961395
+      },
+      {
+        "epoch": 2,
+        "loss": 0.5476995766565843,
+        "f1_dev": 0.7155944023113902,
+        "seconds": 306.89396142959595
+      },
+      {
+        "epoch": 3,
+        "loss": 0.48928902499259463,
+        "f1_dev": 0.7251546985470774,
+        "seconds": 307.0505838394165
+      }
+    ],
+    "final": [
+      {
+        "epoch": 1,
+        "loss": 0.6664465698064305,
+        "seconds": 544.1343836784363
+      },
+      {
+        "epoch": 2,
+        "loss": 0.5211882485914976,
+        "seconds": 552.1630437374115
+      },
+      {
+        "epoch": 3,
+        "loss": 0.4562296115863137,
+        "seconds": 550.0080120563507
+      }
+    ],
+    "archivos_usados": {
+      "semilla1/p_dev.npy": "dev/p_dev_ep3.npy",
+      "semilla1/p_hold.npy": "dev/p_hold_ep3.npy",
+      "semilla1/p_test_dev.npy": "dev/p_test_dev_ep3.npy",
+      "semilla1/p_test.npy": "final/p_test_ep3.npy"
+    },
+    "pesos_finales": "final/xlmr_large_final_fp16.pt (1,1 GB, output de la versión 1)"
+  },
+  "version_2": {
+    "semilla": 20261129,
+    "epocas": 4,
+    "duracion_s": 2421.6,
+    "script": "src/transformers_20261129/kaggle/xlmr_large_kaggle_v2.py",
+    "celda": "src/transformers_20261129/kaggle/celda_kaggle_v2.py",
+    "dev": [
+      {
+        "epoch": 1,
+        "loss": 0.7014216840407346,
+        "f1_dev": 0.7160707660211257,
+        "seconds": 294.69144892692566
+      },
+      {
+        "epoch": 2,
+        "loss": 0.5303044513630069,
+        "f1_dev": 0.7194925375867095,
+        "seconds": 298.34712958335876
+      },
+      {
+        "epoch": 3,
+        "loss": 0.4644500609708491,
+        "f1_dev": 0.7213072568034183,
+        "seconds": 298.7966408729553
+      },
+      {
+        "epoch": 4,
+        "loss": 0.40279425288178794,
+        "f1_dev": 0.7224395405933418,
+        "seconds": 298.411652803421
+      }
+    ],
+    "final": [
+      {
+        "epoch": 1,
+        "loss": 0.6629295281833038,
+        "seconds": 545.3246395587921
+      },
+      {
+        "epoch": 2,
+        "loss": 0.5243519503972494,
+        "seconds": 552.6855063438416
+      },
+      {
+        "epoch": 3,
+        "loss": 0.46473430416430345,
+        "seconds": 552.320473909378
+      },
+      {
+        "epoch": 4,
+        "loss": 0.40821216072072275,
+        "seconds": 550.7717010974884
+      }
+    ],
+    "archivos_usados": {
+      "semilla2/p_dev.npy": "dev_s2/p_dev_ep4.npy",
+      "semilla2/p_hold.npy": "dev_s2/p_hold_ep4.npy",
+      "semilla2/p_test_dev.npy": "dev_s2/p_test_dev_ep4.npy",
+      "semilla2/p_test.npy": "final_s2/p_test_ep4.npy"
+    }
+  },
+  "promedio_2_semillas": "Promedio simple de las probabilidades de semilla1 y semilla2, archivo por archivo."
+}

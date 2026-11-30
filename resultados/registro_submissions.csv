@@ -1,0 +1,12 @@
+modelo,archivo,notebook,descripcion,estado,puntaje_publico
+Naive Bayes,submission_naive_bayes.csv,CHP3,Naive Bayes Bag of Words CV3 grupos,Enviado,0.65792
+Random Forest,submission_random_forest.csv,CHP3,Random Forest Bag of Words CV3 grupos,Enviado,0.63999
+XGBoost,submission_xgboost.csv,CHP3,XGBoost BoW bigramas - 600 rondas - profundidad 6 - CV3 grupos,Enviado (verificado por hash),0.63808
+Red neuronal GRU,submission_red_neuronal.csv,CHP3,PyTorch Embedding64 GRU64 - 6 epocas - CV3 grupos,Enviado (verificado por hash),0.68322
+Ensamble Soft Voting,submission_ensamble.csv,CHP4_N1,Soft Voting NB RF XGB GRU - pesos elegidos por CV3 por grupos,Enviado,0.69116
+Ensamble lineal,submission_ensamble_lineal_mejora.csv,CHP4_N2,No elegido por la validación de desarrollo,No enviado,
+ALBERT Tiny / mezcla,submission_mejora_transformer.csv,CHP4_N3,No elegido por la validación de desarrollo,No enviado,
+Mezcla con ALBERT Base,submission_mejora_albert_base.csv,CHP4_N4,dccuchile/albert-base-spanish + logística + GRU,Enviado,0.72989
+Mezcla con RoBERTuito,submission_ensamble_20261128.csv,CHP4_N5,RoBERTuito + ALBERT Base + GRU + logística,Enviado,0.72997
+Mezcla con XLM-R base,submission_xlmr.csv,CHP4_N6,XLM-R base (ajuste 27.192) + RoBERTuito + ALBERT + logística,Enviado,0.73003
+Ensamble final con XLM-R large,submission_xlmr_large_mezcla.csv,CHP4_N7,XLM-R large 0.5 + RoBERTuito 0.1 + ALBERT Base 0.2 + logística 0.2 - neutra x1.3,Enviado (final),0.74764

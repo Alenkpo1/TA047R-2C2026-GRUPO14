@@ -1,0 +1,360 @@
+{
+  "model": "RedNeuronal",
+  "run_date": "2026-11-09",
+  "seed": 2026,
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "3.0.1",
+    "scipy": "1.16.2",
+    "sklearn": "1.7.2",
+    "joblib": "1.6.0",
+    "torch": "2.8.0+cpu"
+  },
+  "development_rows": 40810,
+  "local_test_rows": 10190,
+  "text_stats": {
+    "mean_tokens_development": 26.40112717471208,
+    "p95_tokens_development": 69.0,
+    "fraction_truncated_at_96": 0.01791227640284244
+  },
+  "cv_summary": [
+    {
+      "model": "RedNeuronal",
+      "trial": "A",
+      "representation": "Embeddings_GRU",
+      "f1_cv": 0.651757556299862,
+      "std_cv": 0.0022562147032419264,
+      "search_seconds": 78.044238399998,
+      "best_params": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "A",
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.002
+      },
+      "best_epochs": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "model": "RedNeuronal",
+      "trial": "B",
+      "representation": "Embeddings_GRU",
+      "f1_cv": 0.635320890471011,
+      "std_cv": 0.001681568710120898,
+      "search_seconds": 97.90827519999584,
+      "best_params": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "B",
+        "hidden_dim": 96,
+        "dropout": 0.4,
+        "learning_rate": 0.001
+      },
+      "best_epochs": [
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "trial": "A",
+      "fold": 0,
+      "f1_cv": 0.652187097441804,
+      "best_epoch": 6,
+      "epochs_executed": 6,
+      "fit_seconds": 25.82354249999844,
+      "vocab_size": 15550,
+      "parameter_count": 1020355,
+      "config": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "A",
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.002
+      }
+    },
+    {
+      "trial": "A",
+      "fold": 1,
+      "f1_cv": 0.6488046516952429,
+      "best_epoch": 6,
+      "epochs_executed": 6,
+      "fit_seconds": 25.79153149999911,
+      "vocab_size": 15652,
+      "parameter_count": 1026883,
+      "config": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "A",
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.002
+      }
+    },
+    {
+      "trial": "A",
+      "fold": 2,
+      "f1_cv": 0.6542809197625391,
+      "best_epoch": 6,
+      "epochs_executed": 6,
+      "fit_seconds": 26.429164400000445,
+      "vocab_size": 15587,
+      "parameter_count": 1022723,
+      "config": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "A",
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "learning_rate": 0.002
+      }
+    },
+    {
+      "trial": "B",
+      "fold": 0,
+      "f1_cv": 0.6329901799259501,
+      "best_epoch": 6,
+      "epochs_executed": 6,
+      "fit_seconds": 33.2066754999978,
+      "vocab_size": 15550,
+      "parameter_count": 1042147,
+      "config": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "B",
+        "hidden_dim": 96,
+        "dropout": 0.4,
+        "learning_rate": 0.001
+      }
+    },
+    {
+      "trial": "B",
+      "fold": 1,
+      "f1_cv": 0.6368953316228416,
+      "best_epoch": 6,
+      "epochs_executed": 6,
+      "fit_seconds": 32.059269599998515,
+      "vocab_size": 15652,
+      "parameter_count": 1048675,
+      "config": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "B",
+        "hidden_dim": 96,
+        "dropout": 0.4,
+        "learning_rate": 0.001
+      }
+    },
+    {
+      "trial": "B",
+      "fold": 2,
+      "f1_cv": 0.6360771598642414,
+      "best_epoch": 6,
+      "epochs_executed": 6,
+      "fit_seconds": 32.642330099999526,
+      "vocab_size": 15587,
+      "parameter_count": 1044515,
+      "config": {
+        "embedding_dim": 64,
+        "max_vocab": 20000,
+        "min_freq": 2,
+        "max_len": 96,
+        "batch_size": 256,
+        "class_weights": [
+          1.0,
+          2.0,
+          1.0
+        ],
+        "weight_decay": 0.0001,
+        "trial": "B",
+        "hidden_dim": 96,
+        "dropout": 0.4,
+        "learning_rate": 0.001
+      }
+    }
+  ],
+  "metric": {
+    "model": "RedNeuronal",
+    "representation": "Embeddings_GRU",
+    "f1_cv": 0.651757556299862,
+    "f1_test": 0.6699134556478312,
+    "precision_test": 0.6723266995783375,
+    "recall_test": 0.6710871770895085,
+    "accuracy_test": 0.7153091265947007,
+    "search_seconds": 175.95251359999384,
+    "prediction_seconds": 0.30511359999945853,
+    "best_params": {
+      "embedding_dim": 64,
+      "max_vocab": 20000,
+      "min_freq": 2,
+      "max_len": 96,
+      "batch_size": 256,
+      "class_weights": [
+        1.0,
+        2.0,
+        1.0
+      ],
+      "weight_decay": 0.0001,
+      "trial": "A",
+      "hidden_dim": 64,
+      "dropout": 0.3,
+      "learning_rate": 0.002,
+      "epochs": 6
+    },
+    "architecture": "Embedding(64) -> GRU -> Dropout -> Linear(3)",
+    "confusion_matrix": [
+      [
+        3257,
+        683,
+        158
+      ],
+      [
+        652,
+        907,
+        412
+      ],
+      [
+        257,
+        739,
+        3125
+      ]
+    ],
+    "class_report": {
+      "0": {
+        "precision": 0.7818050888142103,
+        "recall": 0.7947779404587604,
+        "f1-score": 0.7882381413359149,
+        "support": 4098.0
+      },
+      "1": {
+        "precision": 0.3894375268355517,
+        "recall": 0.46017250126839165,
+        "f1-score": 0.42186046511627906,
+        "support": 1971.0
+      },
+      "2": {
+        "precision": 0.8457374830852503,
+        "recall": 0.7583110895413735,
+        "f1-score": 0.7996417604912999,
+        "support": 4121.0
+      },
+      "accuracy": 0.7153091265947007,
+      "macro avg": {
+        "precision": 0.6723266995783375,
+        "recall": 0.6710871770895085,
+        "f1-score": 0.6699134556478312,
+        "support": 10190.0
+      },
+      "weighted avg": {
+        "precision": 0.7317667112019453,
+        "recall": 0.7153091265947007,
+        "f1-score": 0.7219833733977833,
+        "support": 10190.0
+      }
+    },
+    "kaggle_score": null
+  },
+  "development_fit": {
+    "best_epoch": 6,
+    "best_val_f1": null,
+    "fit_seconds": 34.17293950000021,
+    "vocab_size": 19312,
+    "parameter_count": 1261123,
+    "seed": 2056,
+    "epochs_executed": 6
+  },
+  "final_model": {
+    "best_epoch": 6,
+    "best_val_f1": null,
+    "fit_seconds": 41.34342219999962,
+    "vocab_size": 20000,
+    "parameter_count": 1305155,
+    "seed": 2066,
+    "epochs_executed": 6,
+    "model": "RedNeuronal",
+    "prediction_counts": {
+      "0": 3247,
+      "1": 2177,
+      "2": 3076
+    },
+    "csv": "submission_red_neuronal.csv",
+    "csv_sha256": "f183ab1701bffa8138144e97830659243177786d5841932ef53989b10d98f648",
+    "model_bytes": 5085075
+  },
+  "source_sha256": {
+    "train.csv": "6e4cec5263135da7d7930aeacf111c8caa28caba732e60919bf527a8990e82ae",
+    "test.csv": "96871edd7e7b761ccd40ef247b6b850fa09db5eba1193ad2a80959377fcc3031",
+    "sample_submission.csv": "4d8ed83295c5cb8ec3a3a1e1db084524e106fc7dfada7b0ae2bad011dce2dd99"
+  },
+  "partition_sha256": "8f9580dd09c5788d44268911255aefc6868765d15ee3863363e92f82e5d607e1"
+}

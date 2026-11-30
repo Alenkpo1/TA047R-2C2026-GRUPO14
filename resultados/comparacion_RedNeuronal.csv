@@ -1,0 +1,3 @@
+model,trial,representation,f1_cv,std_cv,search_seconds,best_params,best_epochs
+RedNeuronal,A,Embeddings_GRU,0.651757556299862,0.0022562147032419264,78.044238399998,"{'embedding_dim': 64, 'max_vocab': 20000, 'min_freq': 2, 'max_len': 96, 'batch_size': 256, 'class_weights': [1.0, 2.0, 1.0], 'weight_decay': 0.0001, 'trial': 'A', 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.002}","[6, 6, 6]"
+RedNeuronal,B,Embeddings_GRU,0.635320890471011,0.001681568710120898,97.90827519999584,"{'embedding_dim': 64, 'max_vocab': 20000, 'min_freq': 2, 'max_len': 96, 'batch_size': 256, 'class_weights': [1.0, 2.0, 1.0], 'weight_decay': 0.0001, 'trial': 'B', 'hidden_dim': 96, 'dropout': 0.4, 'learning_rate': 0.001}","[6, 6, 6]"

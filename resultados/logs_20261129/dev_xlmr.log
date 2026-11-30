@@ -1,0 +1,31 @@
+inicio s�b 28/11/2026 18:08:46,97 
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:01,  4.86it/s]Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00,  6.35it/s]Fetching 7 files:  43%|████▎     | 3/7 [00:00<00:00,  5.57it/s]Fetching 7 files:  57%|█████▋    | 4/7 [00:00<00:00,  5.90it/s]Fetching 7 files:  86%|████████▌ | 6/7 [00:01<00:00,  5.38it/s]Fetching 7 files:  86%|████████▌ | 6/7 [00:20<00:03,  3.34s/it]Fetching 7 files: 100%|██████████| 7/7 [01:47<00:00, 15.37s/it]Fetching 7 files: 100%|██████████| 7/7 [01:47<00:00, 15.37s/it]
+Checkpoint: {'model_id': 'FacebookAI/xlm-roberta-base', 'revision': 'e73636d4f797dec63c3081bb6ed5c7b0bb3f2089', 'url': 'https://huggingface.co/FacebookAI/xlm-roberta-base/tree/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089', 'supervision': 'solo preentrenamiento sin etiquetas (sin ajuste de sentimiento)'}
+Prueba tokenizer: ['▁Hola', '▁Amazon']
+Truncados a 128: train 2.36% test 2.25%
+Some weights of XLMRobertaForSequenceClassification were not initialized from the model checkpoint at C:\Users\alenk\Desktop\TP2\Mejora_20261129_BETO\modelos\preentrenado_xlm-roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+desarrollo ep1 300/1841 loss 1.0249 224s (~22.9 min/época) VRAM max 2.63 GB
+desarrollo ep1 600/1841 loss 0.8868 441s (~22.5 min/época) VRAM max 2.64 GB
+desarrollo ep1 900/1841 loss 0.8195 664s (~22.6 min/época) VRAM max 2.64 GB
+desarrollo ep1 1200/1841 loss 0.7816 879s (~22.5 min/época) VRAM max 2.64 GB
+desarrollo ep1 1500/1841 loss 0.7577 1094s (~22.4 min/época) VRAM max 2.64 GB
+desarrollo ep1 1800/1841 loss 0.7408 1303s (~22.2 min/época) VRAM max 2.64 GB
+desarrollo {'epoch': 1, 'loss': 0.7384900322233543, 'seconds': 1332.9227711999993, 'f1_macro': 0.6965269166477427}
+desarrollo ep2 300/1840 loss 0.5908 215s (~21.9 min/época) VRAM max 2.64 GB
+desarrollo ep2 600/1840 loss 0.5893 432s (~22.1 min/época) VRAM max 2.64 GB
+desarrollo ep2 900/1840 loss 0.5878 644s (~21.9 min/época) VRAM max 2.64 GB
+desarrollo ep2 1200/1840 loss 0.5883 852s (~21.8 min/época) VRAM max 2.64 GB
+desarrollo ep2 1500/1840 loss 0.5873 1058s (~21.6 min/época) VRAM max 2.64 GB
+desarrollo ep2 1800/1840 loss 0.5832 1285s (~21.9 min/época) VRAM max 2.64 GB
+desarrollo {'epoch': 2, 'loss': 0.5829447062564609, 'seconds': 1314.1209574999993, 'f1_macro': 0.7019146126801491}
+desarrollo ep3 300/1840 loss 0.4939 218s (~22.3 min/época) VRAM max 2.64 GB
+desarrollo ep3 600/1840 loss 0.4902 436s (~22.3 min/época) VRAM max 2.64 GB
+desarrollo ep3 900/1840 loss 0.4950 644s (~21.9 min/época) VRAM max 2.64 GB
+desarrollo ep3 1200/1840 loss 0.4984 863s (~22.0 min/época) VRAM max 2.64 GB
+desarrollo ep3 1500/1840 loss 0.5032 1076s (~22.0 min/época) VRAM max 2.64 GB
+desarrollo ep3 1800/1840 loss 0.5040 1288s (~22.0 min/época) VRAM max 2.64 GB
+desarrollo {'epoch': 3, 'loss': 0.5038306573547585, 'seconds': 1316.9068105000006, 'f1_macro': 0.714191469405734}
+Listo. Ahora corré mezclar_beto.py para decidir.
+SALIDA 0 s�b 28/11/2026 19:39:39,82 
